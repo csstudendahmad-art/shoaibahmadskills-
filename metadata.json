@@ -1,0 +1,6 @@
+{
+  "name": "Lumen Studio",
+  "description": "AI image generator, custom filter lab, and Gemini 4 Neon video analyzer using your own Gemini API key.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

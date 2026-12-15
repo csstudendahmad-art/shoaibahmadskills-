@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Lumen Studio</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_filters">Filter Lab</string>
+    <string name="nav_video">Video AI</string>
+    <string name="nav_ai_lab">AI Lab</string>
+    <string name="nav_library">Library</string>
+    <string name="api_key_active">API Key Active</string>
+    <string name="api_key_missing">Add API Key</string>
+    <string name="api_key_sheet_title">Gemini API Configuration</string>
+    <string name="api_key_sheet_subtitle">Enter your own Google AI Studio Gemini API key. Stored locally on this device only.</string>
+    <string name="api_key_input_label">Gemini API Key</string>
+    <string name="api_key_input_placeholder">AIza...</string>
+    <string name="api_key_save">Save Key</string>
+    <string name="api_key_verify">Verify Key</string>
+    <string name="api_key_clear">Clear</string>
+    <string name="api_key_get_key">Get a key from Google AI Studio</string>
+    <string name="create_prompt_hint">Describe the image you want to create or how to remix your reference...</string>
+    <string name="create_generate">Generate Image</string>
+    <string name="create_remix">AI Remix Photo</string>
+    <string name="create_open_in_filters">Edit Filters</string>
+    <string name="create_save_gallery">Save</string>
+    <string name="create_share">Share</string>
+    <string name="filters_pick_photo">Pick Photo</string>
+    <string name="filters_save_preset">Save Filter</string>
+    <string name="filters_export">Export</string>
+    <string name="filters_reset">Reset</string>
+    <string name="filters_hold_compare">Hold image to compare original</string>
+    <string name="video_pick">Select Video</string>
+    <string name="video_analyze">Analyze with Gemini 4 Neon</string>
+    <string name="video_question_hint">Ask a specific question about this video (optional)...</string>
+    <string name="library_empty_images">No saved artworks yet. Create an AI image or apply a custom filter to save it here.</string>
+    <string name="library_empty_videos">No video analyses yet. Select a video in Video AI to inspect it with Gemini 4 Neon.</string>
+</resources>
